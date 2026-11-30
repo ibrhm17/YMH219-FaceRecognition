@@ -74,8 +74,8 @@ internal sealed class MainForm : Form
             ColumnCount = 2,
             RowCount = 3
         };
-        page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 63));
-        page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 37));
+        page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 370));
         page.RowStyles.Add(new RowStyle(SizeType.Absolute, 63));
         page.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         page.RowStyles.Add(new RowStyle(SizeType.Absolute, 49));
